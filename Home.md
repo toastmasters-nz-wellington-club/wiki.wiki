@@ -1,12 +1,9 @@
-
-# What is Toastmasters?
-
-Toastmasters is a non-profit educational organisation that teaches public speaking through a worldwide network of clubs. Toastmasters International is headquartered in Colorado, USA.
-Membership exceeds 364,000 people. Since 1924, Toastmasters has helped people from diverse backgrounds become more confident speakers, communicators and leaders.
-
 # Wellington Club
 
-Wellington Club was chartered in August 1965.
+Wellington [Toastmasters](/Toastmasters-International) Club was chartered in August 1965.
+
+![1577130745_WellingtonTMClub](https://user-images.githubusercontent.com/9313746/179372615-bf0e26ac-e74b-46ad-bc94-89a76a701074.jpg)
+
 
 ## When do we meet?
 

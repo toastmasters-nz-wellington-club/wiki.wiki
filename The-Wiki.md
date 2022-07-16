@@ -2,14 +2,16 @@
 
 ## Overview
 
-We are using GitHub Wiki.  
-Static Site built with
- - [mkdocs](https://www.mkdocs.org/)
- - [material theme](https://squidfunk.github.io/mkdocs-material/) via GitHub Actions.  
+We use [GitHub Wiki](https://github.com/toastmasters-nz-wellington-club/wiki/wiki/).  
+We chose it mainly because:
+ * it is a free solution for a project of our type and size (non-profit with little data)
+ * it does not require any infrastructure maintenance
+ * it provides out-of-the-box enterprise grade security, availability
+ * member access can be easily managed via _organisation_
+ * The Wiki can be used as is, but can also be published as a site with GitHub Pages (see below)
 
-## Other considered options
+## Static site
 
-We also considered using something like [wiki.js](https://js.wiki/) or [mediawiki](https://www.mediawiki.org/wiki/MediaWiki) deployed on a dedicated hosting. However, that would involve more maintenance for the infrastructure and, perhaps, more engineering effort.
+The wiki is published as a website at [toastmasters-nz-wellington-club.github.io](https://toastmasters-nz-wellington-club.github.io/)
 
-Using GitHub does not require maintaining our own server, storage and backup infrastructure.
-The static-publishing part (mkdocs) requires some engineering expertise, however in the worst case scenario that can be abandoned and the club can fall back to using only GitHub Wiki for both editing and reading. However, then Google Analytics will not be available.
+We use [mkdocs](https://www.mkdocs.org/) project with [material theme](https://squidfunk.github.io/mkdocs-material/) via GitHub Actions and published as a website with GitHub Pages.  

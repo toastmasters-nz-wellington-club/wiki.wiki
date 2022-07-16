@@ -6,7 +6,6 @@ We are using GitHub Wiki.
 Static Site built with
  - [mkdocs](https://www.mkdocs.org/)
  - [material theme](https://squidfunk.github.io/mkdocs-material/) via GitHub Actions.  
- - [monorepo plugin for mkdocs](https://github.com/backstage/mkdocs-monorepo-plugin)
 
 ## Other considered options
 

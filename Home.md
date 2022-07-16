@@ -9,7 +9,7 @@ Wellington Club was chartered in August 1965.
 
 ## When do we meet?
 
-1st, 3rd & 5th Monday of the month at 17:30
+1st, 3rd & 5th Monday of each month at 17:30
 
 ## Where do we meet?
 

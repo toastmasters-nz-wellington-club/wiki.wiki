@@ -1,9 +1,13 @@
-# Wellington Club
+# Wellington Toastmasters Club
 
-Wellington [Toastmasters](/Toastmasters-International) Club was chartered in August 1965.
+We are a [Toastmasters](/Toastmasters-International/) club, helping people to become confident and proficient public speakers.
 
-![1577130745_WellingtonTMClub](https://user-images.githubusercontent.com/9313746/179372615-bf0e26ac-e74b-46ad-bc94-89a76a701074.jpg)
+Some people feel that public speaking is worse than death!
+But think of all the advantages if you manage to conquer your fears.
+We’ve all had the same fears, and we’ve all been in the same place you might find yourself in.
+This is why we’re so supportive and know how to assist our members with their speaking. 
 
+Come and join us at the next meeting as a guest!
 
 ## When do we meet?
 

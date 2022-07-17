@@ -1,24 +1,35 @@
-# Wellington Toastmasters Club
+# Wellington Toastmasters
 
-We are a [Toastmasters](/Toastmasters-International/) club, helping people to become confident and proficient public speakers.
+Have you ever felt anxiety when speaking in public? Perhaps you were worried about how the audience
+perceives you and whether they understand the key points of your speech. Did you feel like preparing
+a speech is a lot of effort and then delivering it at ease for the audience is even harder?
 
-Some people feel that public speaking is worse than death!
-But think of all the advantages if you manage to conquer your fears.
-We’ve all had the same fears, and we’ve all been in the same place you might find yourself in.
-This is why we’re so supportive and know how to assist our members with their speaking. 
+They say, even after a thousand public speeches, you may feel anxious. However, you may learn to enjoy it,
+while giving to your audience the important message and fun they surely deserve!
 
-Come and join us at the next meeting as a guest!
+We are a [public toastmasters club](/About-Us/) open to all. We leverage our members’ vast experience in public
+speaking to help each other break the plateau and grow above and beyond.
 
-## When do we meet?
+Even the most experienced professionals were beginners at some point. It is crucial to start your
+journey with a proper guide. [Toastmasters International](/Toastmasters-International/) has been in the business since 1924,
+polishing and honing its model. You are welcome to come and join us on your journey to your goals!
 
-1st, 3rd & 5th Monday of each month at 17:30
+Book your first visit to our club! It is free.
+You can be a guest for several meetings while you decide if you want to become a full member.
 
-## Where do we meet?
+We’ve seen radical improvements in people’s confidence, comfort and quality of speeches just
+after several months of practicing public speaking with us. However, please mind that it is not
+possible to learn to ride a bicycle without practicing. It is also impossible to master public
+speaking without training it.
 
-[Saint Andrews, 30 The Terrace, Wellington, 6011](https://goo.gl/maps/tnGQgChxbVZoXJ4AA)
+## Our next meeting agenda
+
+<a href="/next_meeting_agenda_redirect.html" target="_blank">Wellington Club Agenda</a>
+
+## When and where do we meet?
+
+1st, 3rd & 5th Monday of each month at 17:30.
+
+[Saint Andrews, 30 The Terrace, Wellington, 6011, New Zealand](https://goo.gl/maps/tnGQgChxbVZoXJ4AA)
 
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2998.328721959514!2d174.7752639!3d-41.279949699999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d38ae2a5c522f65%3A0x6cf53e3c3f9f871e!2zU3QgQW5kcmV34oCZcw!5e0!3m2!1sen!2snz!4v1658005148078!5m2!1sen!2snz" width="600" height="450" style="border: 0.2em inset;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-## Next meeting
-
-<a href="/next_meeting_agenda_redirect.html" target="_blank">Our next meeting Agenda</a>

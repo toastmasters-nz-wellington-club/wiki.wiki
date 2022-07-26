@@ -1,4 +1,4 @@
 - [Home](Home.md)
 - [About Us](About-Us.md)
-- Club Wiki
+- [Club Wiki](The-Wiki.md)
     - *

@@ -4,11 +4,11 @@
 
 We use [GitHub Wiki](https://github.com/toastmasters-nz-wellington-club/wiki/wiki/).  
 We chose it mainly because:
- * it is a free solution for a project of our type and size (non-profit with little data)
- * it does not require any infrastructure maintenance
- * it provides out-of-the-box enterprise grade security, availability
- * member access can be easily managed via _organisation_
- * The Wiki can be used as is, but can also be published as a site with GitHub Pages (see below)
+ - it is a free solution for a project of our type and size (non-profit with little data)
+ - it does not require any infrastructure maintenance
+ - it provides out-of-the-box enterprise grade security, availability
+ - member access can be easily managed via _organisation_
+ - The Wiki can be used as is, but can also be published as a site with GitHub Pages (see below)
 
 
 ## How to get edit access to the wiki
